@@ -1,48 +1,39 @@
 <div align="center">
-  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=FF0070&center=true&vCenter=true&width=500&lines=DAW+Student+%40+IES+Bel%C3%A9n;Fullstack+Dev+%7C+Java+%2c+React+%26+Svelte5;E-Sports+Enthusiast+%26+Sysadmin" alt="Typing SVG" /></a>
+  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=FF0070&center=true&vCenter=true&width=520&lines=DAW+Student+%40+IES+Bel%C3%A9n;Fullstack+Dev+%7C+Java%2C+JS+%26+Spring+Boot;Learning+C%23+%7C+Linux+%26+Motorsport+Fan" alt="Typing SVG" /></a>
 </div>
 
-## Hi there, I'm Adrián 👋 
+## Hi there, I'm Adrián Acevedo 👋
 
-I'm a Web Application Development (DAW) student based in Málaga, blending my passion for software engineering. 
+I'm a Web Application Development (DAW) student based in Málaga with a background in Microcomputer Systems and Networks (SMR). I enjoy building practical full-stack applications, automating things with bots, and tinkering with Linux servers and Docker.
 
 ### 🔭 What I'm currently working on
-- **Mooni Network:** A custom Fabric Minecraft server network featuring bespoke game modes (like Pankration) built with Java, alongside its web frontend using React and Vite.
-- **XendHub / Ezo Hub:** Analytics and performance dashboards for Counter-Strike 2.
-- **DAW @ IES Belén:** Finishing my superior grade expanding my knowledge in Java, Angular, JavaScript, data visualization and system architecture.
+- **Endurance Pitwall Strategy App:** Designing a live race strategy and telemetry platform inspired by endurance motorsport (WEC) as my final DAW capstone project.
+- **BorjaBot:** A custom Node.js Discord bot (`discord.js` & `@discordjs/voice`) that automatically joins voice channels to play personalized sound clips for specific users.
+- **Live Match Stats Tracker:** A tablet-friendly HTML & JavaScript web app built to track live futsal match statistics in real time with CSV/Excel export.
+- **DAW @ IES Belén:** Finishing my Higher Vocational Training, expanding my skills in Java (Spring Boot, Hibernate/JPA), JavaScript, relational databases, Docker, and system administration.
+- **🌱 Currently Learning:** Diving into **C#** to broaden my backend and software development toolkit.
 
 ### 💻 Tech Stack & Tools
 <p>
-  <a href="https://developer.mozilla.org/es/docs/Web/JavaScript" target="_blank"><img src="https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E" alt="JavaScript" /></a>
-  <a href="https://react.dev/" target="blank"><img src="https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB" alt="React" /></a>
-  <a href="https://docs.oracle.com/en/java/" target="blank"><img src="https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" /></a>
-  <a href="https://svelte.dev/docs" target="blank"><img src="https://img.shields.io/badge/svelte-%23f1413d.svg?style=for-the-badge&logo=svelte&logoColor=white" alt="Svelte" /></a>
-  <a href="https://dev.mysql.com/doc/" target="blank"><img src="https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" /></a>
-  <a href="https://wiki.archlinux.org/" target="blank"><img src="https://img.shields.io/badge/Arch_Linux-1793D1?style=for-the-badge&logo=arch-linux&logoColor=white" alt="Arch Linux" /></a>
+  <a href="https://docs.oracle.com/en/java/" target="_blank"><img src="https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" /></a>
+  <a href="https://spring.io/projects/spring-boot" target="_blank"><img src="https://img.shields.io/badge/spring_boot-%236DB33F.svg?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot" /></a>
+  <a href="https://learn.microsoft.com/en-us/dotnet/csharp/" target="_blank"><img src="https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white" alt="C#" /></a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank"><img src="https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E" alt="JavaScript" /></a>
+  <a href="https://nodejs.org/" target="_blank"><img src="https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white" alt="Node.js" /></a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank"><img src="https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" /></a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/CSS" target="_blank"><img src="https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" /></a>
+  <a href="https://dev.mysql.com/doc/" target="_blank"><img src="https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" /></a>
+  <a href="https://www.docker.com/" target="_blank"><img src="https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" /></a>
+  <a href="https://ubuntu.com/" target="_blank"><img src="https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white" alt="Ubuntu" /></a>
 </p>
 
-### 🎮 Gaming & E-Sports
-> _Fun fact: I Love videogames, CS2, Minecraft, Destiny 2, The Binding of Issac... There are some pages of my profile games._
-
-<p>
-  <a href="https://steamcommunity.com/id/LiberSinon/"><img src="https://img.shields.io/badge/steam-%23000000.svg?style=for-the-badge&logo=steam&logoColor=white" alt="Steam"/></a>
-  <a href="https://www.faceit.com/es/players/LiberSinon"><img src="https://img.shields.io/badge/FACEIT-%23FF5500.svg?style=for-the-badge&logo=faceit&logoColor=white" alt="FACEIT"/></a>
-</p>
+### 🏁 Beyond the Code
+> _Fun fact: When I'm not coding or breaking things in a Linux VM, I'm probably following endurance racing (WEC), playing futsal, or setting up overly strict challenge rules for Pokémon Platinum._
 
 ### 📫 How to reach me
-- **Email:** libertoperez55@gmail.com | lperval2903@g.educaand.es
-- **Ask me about:** E-Sports organization, competitive CS2 mechanics (ESEA S56 & S58 / 26k+ Premier), custom Minecraft server infrastructure.
+- **Email:** adrian.acevedo.ortega@gmail.com
+- **Ask me about:** Java & Spring Boot backends, Docker containers, Linux servers, Discord bots, or endurance motorsport strategy.
+
 <!--
 **AdrianAcevedoOrtega/AdrianAcevedoOrtega** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
 -->
